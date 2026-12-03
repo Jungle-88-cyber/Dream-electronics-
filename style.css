@@ -1,0 +1,29 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background:#f0f2f5; color:#222; }
+.sidebar { width:230px; background:#0f172a; color:white; height:100vh; position:fixed; padding:20px; }
+.sidebar h2 { color:#fbbf24; margin-bottom:5px; }
+.sidebar p { font-size:12px; color:#94a3b8; margin-bottom:25px; }
+.sidebar a { display:block; color:white; text-decoration:none; padding:12px; border-radius:8px; margin-bottom:5px; }
+.sidebar a:hover, .sidebar a.active { background:#1e293b; color:#fbbf24; }
+.main { margin-left:230px; padding:25px; }
+.cards { display:grid; grid-template-columns: repeat(4, 1fr); gap:15px; margin:20px 0; }
+.card { background:white; padding:20px; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+.card h3 { font-size:13px; color:#64748b; }
+.card h1 { font-size:28px; margin-top:5px; }
+.card.blue { border-top:4px solid #2563eb; } .card.green { border-top:4px solid #16a34a; }
+.card.orange { border-top:4px solid #ea580c; } .card.red { border-top:4px solid #dc2626; }
+table { width:100%; background:white; border-collapse:collapse; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+th { background:#0f172a; color:white; text-align:left; padding:12px; }
+td { padding:12px; border-bottom:1px solid #eee; }
+.btn { padding:9px 15px; border:none; border-radius:8px; cursor:pointer; text-decoration:none; display:inline-block; font-size:14px; }
+.btn-blue { background:#2563eb; color:white; } .btn-green { background:#16a34a; color:white; }
+.btn-red { background:#dc2626; color:white; } .btn-yellow { background:#f59e0b; color:white; }
+input, select { width:100%; padding:11px; margin:8px 0 15px; border:1px solid #ddd; border-radius:8px; }
+.form-box { background:white; padding:25px; border-radius:12px; max-width:600px; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+.login-wrap { display:flex; justify-content:center; align-items:center; height:100vh; background:#0f172a; }
+.login-box { background:white; padding:35px; width:380px; border-radius:15px; text-align:center; }
+.login-box h1 { color:#0f172a; } .login-box span { color:#f59e0b; }
+.badge { padding:4px 10px; border-radius:20px; font-size:12px; }
+.badge-red { background:#fee2e2; color:#dc2626; } .badge-green { background:#dcfce7; color:#16a34a; }
+.search-box { margin-bottom:15px; display:flex; gap:10px; }
+@media(max-width:768px){ .sidebar{display:none;} .main{margin-left:0;} .cards{grid-template-columns:1fr 1fr;} }
